@@ -147,7 +147,7 @@ Photos: `photos/desk/` (4)
 - الرجل بتتظبط من 60 لـ 90 سم فتختار الارتفاع اللي يريحك
 - سهل يتفك ويتنقل
 
-قابل للتفاوض في حدود بسيطة. النقل على المشتري.
+قابل للتفاوض في حدود بسيطة.
 
 —————
 ENGLISH
@@ -159,7 +159,7 @@ Condition: used for about 5 years, still solid and stable. Normal signs of use. 
 - Legs adjust from 60 to 90 cm, so you can set the height you like
 - Easy to take apart for transport
 
-Slightly negotiable. Buyer handles transport.
+Slightly negotiable.
 ```
 
 ## monitor - EGP 8500 - ad 209747050

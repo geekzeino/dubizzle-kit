@@ -34,7 +34,7 @@ description: Sell used items on dubizzle.com.eg (Egypt) - write AR+EN listings, 
 - Arabic first, English below (same content). Keep Negotiable ON; price at the researched sweet spot.
 - Add a `💰` line: official new price + where (with a compact price screenshot as the LAST photo) and what used ones sell for.
 - Be honest: list what is missing (e.g. Wacom = pen + box only, no stand/nibs), flaws shown in photos (Yeti USB port).
-- No "photos were edited" note. No cable mention on the Wacom. No pickup/location line (dubizzle shows the area; delivery is agreed in chat); desk keeps "buyer handles transport".
+- No "photos were edited" note. No cable mention on the Wacom. No pickup, location, delivery or "buyer handles transport" lines at all (dubizzle shows the area; delivery is agreed in chat).
 - Pricing method: 3+ web searches (Amazon.eg, Jumia, local shops, dubizzle comps); ask ~10% above the target to leave haggle room.
 
 ## Photo rules (user complaints, all binding)
