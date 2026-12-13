@@ -1,0 +1,1 @@
+(async()=>{const out={};for(const id of ['type','make']){const e=document.getElementById(id);if(!e)continue;e.click();e.focus();await __sleep(1200);const txt=document.body.innerText;out[id]=txt.slice(txt.indexOf('/20'),txt.indexOf('Ad title')).slice(0,900);document.body.click();await __sleep(500)}return JSON.stringify(out)})()
