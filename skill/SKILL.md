@@ -20,6 +20,9 @@ description: Sell used items on dubizzle.com.eg (Egypt) - write AR+EN listings, 
 - Titles, AR+EN descriptions, prices: `~/scripts/dubizzle/tools/items.json` (keys: piano, mouse, wacom, desk, monitor, yeti, purifier).
 - Tools: `~/scripts/dubizzle/tools/` (copy to `/tmp/dbz-tools` before use: scripts import from there; run from the Dell, they call `ssh host` for Ryzen paths).
 
+## Backup for other PCs/agents
+- Private repo `geekzeino/dubizzle-kit` (LISTINGS.md, photos/, raw/, tools/, skill/); full zip on release v2026-12-14. Get it: `gh repo clone geekzeino/dubizzle-kit` or `gh release download v2026-12-14 -R geekzeino/dubizzle-kit`. Local copy: Ryzen ~/dubizzle-kit and ~/scripts/dubizzle/dubizzle-kit-20261214.zip.
+
 ## Expiry and relisting (checked 2026-12-14, help.dubizzle.com.eg)
 - Free ads live 30 days -> these expire 12 Jan 2027 ("Your ad expires on 12/01/2027" is DD/MM). No free extension.
 - After expiry: re-post from My Ads (free or package ads can be re-posted). Expired ads can only be deleted, not edited.
