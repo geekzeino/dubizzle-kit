@@ -144,6 +144,7 @@ Photos: `photos/desk/` (4)
 
 الحالة: مستعمل حوالي 5 سنين، ولسه متين وثابت. فيه آثار استخدام عادية. من غير كرتونة. أول صورة هي صورة الموديل من كتالوج ايكيا، والتانية كتيب التركيب الأصلي.
 
+- مقاس السطح 160 × 80 سم، وسمكه 2 سم
 - الرجل بتتظبط من 60 لـ 90 سم فتختار الارتفاع اللي يريحك
 - سهل يتفك ويتنقل
 
@@ -156,6 +157,7 @@ IKEA THYGE desk, white top with silver metal legs.
 
 Condition: used for about 5 years, still solid and stable. Normal signs of use. No original packaging. First photo is the IKEA catalogue photo of the model; second is the original assembly manual.
 
+- Top size 160 × 80 cm, 2 cm thick
 - Legs adjust from 60 to 90 cm, so you can set the height you like
 - Easy to take apart for transport
 
